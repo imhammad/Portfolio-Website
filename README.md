@@ -18,7 +18,7 @@ The portfolio details my technical background across multiple domains:
 *   **Web Development:** Full-stack development utilizing frameworks and tools like React, Vite, and Tailwind CSS.
 *   **AI & Data Science:** Machine Learning, predictive modeling, and data preprocessing.
 
-## 💻 Featured Projects
+## Featured Projects
 
 The site provides an in-depth look at several of my key projects:
 
