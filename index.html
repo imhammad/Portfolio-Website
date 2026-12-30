@@ -1,373 +1,112 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hammad Hassan</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<meta charset="utf-8">
+<title>Hammad Hassan, AI engineering</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Hammad Hassan builds AI systems that can show their work. Final-year computer science student, looking for an AI engineering internship from April 2027.">
+<link rel="canonical" href="https://imhammad.github.io/Portfolio-Website/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hammad Hassan">
+<meta property="og:description" content="I build AI systems that can show their work.">
+<meta property="og:url" content="https://imhammad.github.io/Portfolio-Website/">
+<meta property="og:image" content="https://imhammad.github.io/Portfolio-Website/assets/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Newsreader:opsz,wght@72,400&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- header site -->
-    <header>
-        <div class="logo"><span>H</span>ammad.</div>
-        <ul class="navlist">
-            <li><a href="#home" style="--i:1;">Home</a></li>
-            <li><a href="#about" style="--i:2;">About</a></li>
-            <li><a href="#services" style="--i:3;">Services</a></li>
-            <li><a href="#skills" style="--i:4;">Skills</a></li>
-            <li><a href="#portfolio" style="--i:5;">Portfolio</a></li>
-            <li><a href="#contact" style="--i:6;">Contact</a></li>
-        </ul>
-        <div id="menu-icon" class="bx bx-menu"></div>
-    </header>
+<a class="skip" href="#work">Skip to the work</a>
 
-    <!-- home section ---------------------------------->
-    <section id="home" class="home">
-        <div class="home-content scroll-scale">
-            <h1>Hi! I'm Hammad Hassan</h1>
-            <div class="change-text">
-                <h3>And I'm a</h3>
-                <h3>
-                    <span class="word">Researcher</span>
-                    <span class="word">AI&nbsp;Engineer</span>
-                    <span class="word">Web&nbsp;Developer</span>
-                    <span class="word">Frontend&nbsp;Developer</span>
-                    <span class="word">AI&nbsp;Researcher</span>
-                </h3>
-            </div>
+<header class="w">
+  <nav aria-label="Main">
+    <b>Hammad Hassan</b>
+    <div>
+      <a href="Hammad_Hassan_Resume.pdf">Resume</a>
+      <a href="https://github.com/imhammad">GitHub</a>
+      <a href="https://www.linkedin.com/in/hammad-has/">LinkedIn</a>
+      <a href="mailto:hammadhassan319@gmail.com">Email</a>
+    </div>
+  </nav>
+  <div class="open play">
+    <h1 class="line" aria-label="I build AI systems that can show their work.">I build AI <s>demos</s> <s style="--d:.5s">magic</s> systems that can show their work.</h1>
+    <div class="intro">
+      <p>I'm a final-year computer science student on a full scholarship at Albukhary International University in Malaysia. I build tools that check, correct and explain what AI does.</p>
+      <p>Looking for an AI engineering internship from April 2027.</p>
+    </div>
+  </div>
+</header>
 
-            <p>I break things, fix them smarter, and teach machines to do the same! A computer science student with a passion for research and development. I'd love to collaborate on innovative projects that push the boundaries of technology. </p>
+<main id="work">
 
-            <div class="info-box">
-                <div class="email-info">
-                    <h5>Email :</h5>
-                    <span>hammadhassan319@gmail.com</span>
-                </div>
-            </div>
+<section class="w mb play" data-name="ModelBump">
+  <p class="big line"><span class="sr" id="swap-text">Your app runs on gpt-5.1, replaced by gpt-6-sol.</span><span aria-hidden="true">Your app runs on <s id="old">gpt-5.1</s> <span class="new" id="new">gpt-6-sol</span></span></p>
+  <div class="note"><h2>ModelBump</h2><div>
+    <p>AI companies switch off their old models, and apps built on them break. ModelBump finds the old model in your code, tests the new one on your own prompts, and opens the fix for you to approve.</p>
+    <p class="links"><a href="https://github.com/imhammad/modelbump">See the code</a> <a href="https://imhammad.github.io/modelbump/">Read the docs</a></p>
+    <small><span id="when">OpenAI switches gpt-5.1 off on 1 April 2027 and recommends gpt-6-sol.</span> Free and open source, version 1.0.</small>
+  </div></div>
+</section>
 
-            <div class="btn-box">
-                <a href="Hammad_Hassan_Resume.pdf" download="Hammad Hassan" target="_blank" class="btn">Download CV</a>
-                <a href="https://www.upwork.com/freelancers/~01b74ff03dfeb12769?viewMode=1" target="_blank" class="btn">Hire Me Now</a>
-            </div>
+<section class="w air play" data-name="AirSight">
+  <canvas aria-hidden="true"></canvas>
+  <dl class="three line">
+    <div><dt>A cheap air sensor said</dt><dd>67</dd></div>
+    <div><dt>AirSight corrected it to</dt><dd id="fix">12</dd></div>
+    <div><dt>The official monitor said</dt><dd>13</dd></div>
+  </dl>
+  <div class="note"><h2>AirSight</h2><div>
+    <p>Cheap pollution sensors are everywhere, but they often read far too high. AirSight learns from the few official monitors and corrects the rest, live, across the San Francisco Bay Area. Over 30 days it cut the error by 54%.</p>
+    <p class="links"><a href="https://airsight.tailbcc5c4.ts.net">See it live</a> <a href="https://github.com/imhammad/airsight">See the code</a></p>
+    <small>One hour in West Oakland on 16 December 2026, picked because the correction helped a lot. Fine dust, in µg/m³.</small>
+  </div></div>
+</section>
 
-            <div class="social-icons">
-                <a href="https://www.facebook.com/profile.php?id=100009173705128" target="_blank"><i class='bx bxl-facebook' ></i></a>
-                <a href="#" target="_blank"><i class='bx bxl-instagram' ></i></a>
-                <a href="https://www.linkedin.com/in/hammad-has/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
-                <a href="https://github.com/imhammad" target="_blank"><i class='bx bxl-github' ></i></a>
-            </div>
+<section class="w hb play" data-name="HummingBird">
+  <p class="big line"><span class="sr">Write an email to my landlord about the broken heater</span><span aria-hidden="true"><span class="x"><i>Hi there, </i></span><span class="x"><i>hope you're </i></span><span class="x"><i>doing well. </i></span>Write an email to my landlord <span class="x"><i>basically </i></span>about the broken <span class="keep">heater<span class="x"><i>,</i></span></span> <span class="x"><i>thank you so much</i></span></span></p>
+  <div class="note"><h2>HummingBird</h2><div>
+    <p>Every extra word you send an AI costs money and energy. HummingBird sits beside whatever you're typing in on Windows and suggests a shorter prompt that means the same thing. On 1,249 test prompts it cut about 25%.</p>
+    <small>My final-year project, built with a team of three that I lead. The code is private. The prompt above is an example written for this page. It started as “Hi there, hope you're doing well. Write an email to my landlord basically about the broken heater, thank you so much”.</small>
+  </div></div>
+</section>
 
-        </div>
+<section class="w en" data-name="Engram">
+  <p class="big line" id="mem">Engram remembers what you did, so you don't have to.</p>
+  <div class="note"><h2>Engram</h2><div>
+    <p>A private memory for your Mac. Ask what you were reading on Tuesday and it answers from what was on your screen, and shows where it found it. It never goes online.</p>
+    <p class="links"><a href="https://github.com/imhammad/engram">See the code</a></p>
+    <small id="mem-note" hidden>The line above is counted by this page while you scroll. It isn't sent anywhere.</small>
+  </div></div>
+</section>
 
-        <div class="home-image scroll-scale">
-            <div class="img-box">
-                <img src="img/main_picture-Photoroom.png" alt="Hammad Hassan">
-            </div>
+<section class="w ca play" data-name="the research">
+  <p class="big line"><span class="sr">Nine answers from an AI, each ending “I'm sure”. Four of them are wrong.</span><span aria-hidden="true"><span>Cat, I'm sure.</span> <span>Ship, I'm sure.</span> <s>Frog, I'm sure.</s> <span>Horse, I'm sure.</span> <s style="--d:.45s">Truck, I'm sure.</s> <s style="--d:.9s">Bird, I'm sure.</s> <span>Dog, I'm sure.</span> <s style="--d:1.35s">Plane, I'm sure.</s> <span>Deer, I'm sure.</span></span></p>
+  <div class="note"><h2>Research: do small AI models know when they're wrong?</h2><div>
+    <p>To run on a phone, an AI model gets shrunk. I compared 33 models on photos that got steadily worse. By the end they were right only about half the time, and still sounded confident.</p>
+    <p class="links"><a href="https://github.com/imhammad/calib-compress">See the study</a></p>
+    <small>I'm the lead author, working with Prof. Paolo Mignone of Università Telematica Pegaso. In preparation for a journal. The nine answers above are an illustration. Four are wrong, about how often the original network was wrong on the worst photos.</small>
+  </div></div>
+</section>
 
-            <div class="liquid-shape">
-                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
-                <path fill="#12f7ff">
-                    <animate attributeName="d"
-                        dur="20000ms"
-                        repeatCount="indefinite"
-                        values="
-                        M424.5,293Q399,336,383,394.5Q367,453,308.5,471.5Q250,490,196,463.5Q142,437,128.5,382.5Q115,328,90.5,289Q66,250,72,200.5Q78,151,117.5,120Q157,89,203.5,45.5Q250,2,296.5,45.5Q343,89,367.5,128.5Q392,168,421,209Q450,250,424.5,293Z;
+<section class="w"><div class="facts">
+  <div><h2>Studying</h2><p>Bachelor of Computer Science (Honours) at Albukhary International University, on a full scholarship. CGPA 4.00 out of 4.00. Graduating November 2027.</p></div>
+  <div><h2>Also in research</h2><p>I studied 40,876 times that open-source projects changed AI models. About 58% of projects moved only after the old model was already gone. The paper is ready for submission.</p></div>
+  <div><h2>Teaching</h2><p>I founded the <a href="https://aletheia-cs-club.vercel.app/">Aletheia CS Club</a>, which teaches students practical AI and computing. We've run a prompt competition, an Arduino course for women and a ten-session computer vision bootcamp, and built a <a href="https://aletheia-ashen.vercel.app/">learning platform</a>.</p></div>
+  <div><h2>What I work with</h2><p>Python, TypeScript, Rust and SQL. PyTorch, LightGBM, Hugging Face, ONNX Runtime and llama.cpp for models. FastAPI, PostgreSQL and React around them. Docker, GitHub Actions and Grafana to keep them running.</p></div>
+  <div><h2>Certificates</h2><p>PCEP Certified Entry-Level Python Programmer, from the Python Institute. Crash Course on Python and Technical Support Fundamentals, from Google.</p></div>
+</div></section>
 
-                        M462.5,307Q447,364,404.5,403.5Q362,443,306,438.5Q250,434,193.5,440Q137,446,116.5,392.5Q96,339,89.5,294.5Q83,250,60.5,189Q38,128,83.5,84.5Q129,41,189.5,29.5Q250,18,291.5,62Q333,106,392,120Q451,134,464.5,192Q478,250,462.5,307Z;
+</main>
 
-                        M442.5,290Q389,330,373.5,384Q358,438,304,436.5Q250,435,188,450Q126,465,85.5,416.5Q45,368,66.5,309Q88,250,75.5,196Q63,142,111.5,117.5Q160,93,205,77Q250,61,293,81Q336,101,358.5,137.5Q381,174,438.5,212Q496,250,442.5,290Z;
-
-                        M434.5,291.5Q393,333,362,361.5Q331,390,290.5,431Q250,472,191.5,462.5Q133,453,94,407.5Q55,362,52,306Q49,250,62.5,199.5Q76,149,120.5,126Q165,103,207.5,97.5Q250,92,310,67Q370,42,414.5,85.5Q459,129,467.5,189.5Q476,250,434.5,291.5Z;
-
-                        M457,298.5Q418,347,389.5,394.5Q361,442,305.5,431Q250,420,198.5,424Q147,428,113.5,388Q80,348,63.5,299Q47,250,49.5,193Q52,136,113,127Q174,118,212,67.5Q250,17,299.5,48Q349,79,384,115.5Q419,152,457.5,201Q496,250,457,298.5Z;
-
-                        M411,297.5Q415,345,377,374.5Q339,404,294.5,418.5Q250,433,209.5,412Q169,391,140,360.5Q111,330,97,290Q83,250,60.5,188.5Q38,127,102,116Q166,105,208,96.5Q250,88,294.5,92Q339,96,394.5,115.5Q450,135,428.5,192.5Q407,250,411,297.5Z;
-
-                        M434,296Q410,342,384,389Q358,436,304,460Q250,484,210.5,436Q171,388,115,374Q59,360,53.5,305Q48,250,52,194Q56,138,95,94Q134,50,192,64Q250,78,293.5,88.5Q337,99,401.5,112.5Q466,126,462,188Q458,250,434,296Z;
-
-                        M424.5,293Q399,336,383,394.5Q367,453,308.5,471.5Q250,490,196,463.5Q142,437,128.5,382.5Q115,328,90.5,289Q66,250,72,200.5Q78,151,117.5,120Q157,89,203.5,45.5Q250,2,296.5,45.5Q343,89,367.5,128.5Q392,168,421,209Q450,250,424.5,293Z;
-                        "
-                    ></animate>
-                </path>
-                </svg>
-            </div>
-
-            <div class="liquid-shape">
-                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
-                <path fill="#12f7ff">
-                    <animate attributeName="d"
-                        dur="20000ms"
-                        repeatCount="indefinite"
-                        values="
-                        M424.5,293Q399,336,383,394.5Q367,453,308.5,471.5Q250,490,196,463.5Q142,437,128.5,382.5Q115,328,90.5,289Q66,250,72,200.5Q78,151,117.5,120Q157,89,203.5,45.5Q250,2,296.5,45.5Q343,89,367.5,128.5Q392,168,421,209Q450,250,424.5,293Z;
-
-                        M462.5,307Q447,364,404.5,403.5Q362,443,306,438.5Q250,434,193.5,440Q137,446,116.5,392.5Q96,339,89.5,294.5Q83,250,60.5,189Q38,128,83.5,84.5Q129,41,189.5,29.5Q250,18,291.5,62Q333,106,392,120Q451,134,464.5,192Q478,250,462.5,307Z;
-
-                        M442.5,290Q389,330,373.5,384Q358,438,304,436.5Q250,435,188,450Q126,465,85.5,416.5Q45,368,66.5,309Q88,250,75.5,196Q63,142,111.5,117.5Q160,93,205,77Q250,61,293,81Q336,101,358.5,137.5Q381,174,438.5,212Q496,250,442.5,290Z;
-
-                        M434.5,291.5Q393,333,362,361.5Q331,390,290.5,431Q250,472,191.5,462.5Q133,453,94,407.5Q55,362,52,306Q49,250,62.5,199.5Q76,149,120.5,126Q165,103,207.5,97.5Q250,92,310,67Q370,42,414.5,85.5Q459,129,467.5,189.5Q476,250,434.5,291.5Z;
-
-                        M457,298.5Q418,347,389.5,394.5Q361,442,305.5,431Q250,420,198.5,424Q147,428,113.5,388Q80,348,63.5,299Q47,250,49.5,193Q52,136,113,127Q174,118,212,67.5Q250,17,299.5,48Q349,79,384,115.5Q419,152,457.5,201Q496,250,457,298.5Z;
-
-                        M411,297.5Q415,345,377,374.5Q339,404,294.5,418.5Q250,433,209.5,412Q169,391,140,360.5Q111,330,97,290Q83,250,60.5,188.5Q38,127,102,116Q166,105,208,96.5Q250,88,294.5,92Q339,96,394.5,115.5Q450,135,428.5,192.5Q407,250,411,297.5Z;
-
-                        M434,296Q410,342,384,389Q358,436,304,460Q250,484,210.5,436Q171,388,115,374Q59,360,53.5,305Q48,250,52,194Q56,138,95,94Q134,50,192,64Q250,78,293.5,88.5Q337,99,401.5,112.5Q466,126,462,188Q458,250,434,296Z;
-
-                        M424.5,293Q399,336,383,394.5Q367,453,308.5,471.5Q250,490,196,463.5Q142,437,128.5,382.5Q115,328,90.5,289Q66,250,72,200.5Q78,151,117.5,120Q157,89,203.5,45.5Q250,2,296.5,45.5Q343,89,367.5,128.5Q392,168,421,209Q450,250,424.5,293Z;
-                        "
-                    ></animate>
-                </path>
-                </svg>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section ----------------------------------------->
-
-    <section id="about" class="about">
-        <div class="img-about scroll-scale">
-            <img src="img/new-hammad.png">
-            <div class="info-about1">
-                <span>5+</span>
-                <p>Years of Experience</p>
-            </div>
-            <div class="info-about2">
-                <span>20+</span>
-                <p>Projects Completed</p>
-            </div>
-            <div class="info-about3">
-                <span>15+</span>
-                <p>Certificates & Awards</p>
-            </div>
-        </div>
-
-        <div class="about-content scroll-scale">
-            <h2>About Me</h2>
-            <h3>A story of good</h3>
-            <p>My journey in the tech world began when I was 16, and since then, I have developed a keen eye for detail and a relentless drive to improve and innovate. Whether it's building a website from scratch or enhancing existing platforms, I bring a blend of creativity, technical expertise, and problem-solving abilities to every project I undertake. <br>
-            <br>
-
-            In addition to my technical skills, I am a dedicated and passionate worker with strong leadership capabilities by running my own club Aletheia, which aims to promote critical thinking and intellectual growth and build technical skills to reduce unemployment i.e. focusing on (ZERO Unemployment). I thrive in collaborative environments and am always eager to take on new challenges. Fluent in English, I can effectively communicate complex ideas and work seamlessly with diverse teams. <br>
-            <br>
-            Feel free to explore my portfolio to see some of the projects I've worked on. If you have any questions or would like to collaborate, don't hesitate to get in touch! </p>
-        </div>
-    </section>
-
-    <!--- Services Section ----------------------------------------->
-
-    <section id="services" class="services">
-        <div class="main-text scroll-scale">
-            <span>What I do</span>
-            <h2>My Expertise</h2>
-        </div>
-
-        <div class="section-services scroll-bottom">
-            <div class="service-box">
-                <i class='bx bxs-layer service-icon'></i>
-                <h3>Software Engineering</h3>
-                <p>As a software engineer, I specialize in designing and developing robust and scalable software solutions. I have a strong foundation in programming languages, algorithms, and software architecture. My work focuses on creating efficient, maintainable, and user-friendly applications that meet the highest standards of quality and performance.</p>
-            </div>
-
-            <div class="service-box">
-                <i class='bx bx-code-alt service-icon'></i>
-                <h3>AI Engineering</h3>
-                <p>As an AI engineer, I specialize in developing intelligent systems and machine learning models that solve real-world problems. I have a strong foundation in algorithms, data analysis, and deep learning techniques. My work focuses on creating innovative AI solutions that are both effective and efficient.</p>
-            </div>
-
-            <div class="service-box">
-                <i class='bx bx-desktop service-icon'></i>
-                <h3>Researcher</h3>
-                <p>As a researcher, I am passionate about exploring new ideas and pushing the boundaries of knowledge. I conduct thorough investigations, analyze data, and synthesize findings to contribute meaningfully to my field. My research skills enable me to approach problems systematically and develop evidence-based solutions. Currently working on Cross-Dataset Domain Adaptation for EEG Seizure Detection</p>
-            </div>
-        </div>
-    </section>
-
-    <!------- Skills Section ------------------------------------------------->
-
-    <section id="skills" class="skills">
-        <div class="main-text scroll-scale">
-            <span>Technical and Professional</span>
-            <h2>My Skills</h2>
-        </div>
-
-        <div class="skill-main">
-            <div class="skill-left scroll-scale">
-                <h3>Technical Skills</h3>
-
-                <div class="skill-bar">
-                    <div class="info">
-                        <p>Python</p>
-                        <p>95%</p>
-                    </div>
-                    <div class="bar">
-                        <span class="html"></span>
-                    </div>
-                </div>
-
-                <div class="skill-bar">
-                    <div class="info">
-                        <p>Machine Learning</p>
-                        <p>90%</p>
-                    </div>
-                    <div class="bar">
-                        <span class="css"></span>
-                    </div>
-                </div>
-
-                <div class="skill-bar">
-                    <div class="info">
-                        <p>JavaScript</p>
-                        <p>90%</p>
-                    </div>
-                    <div class="bar">
-                        <span class="javascript"></span>
-                    </div>
-                </div>
-
-                <div class="skill-bar">
-                    <div class="info">
-                        <p>MySQL</p>
-                        <p>80%</p>
-                    </div>
-                    <div class="bar">
-                        <span class="python"></span>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="skill-right scroll-scale">
-                <h3>Professional Skills</h3>
-                <div class="professional">
-                    <div class="box">
-                        <div class="circle" data-dots="70" data-percent="90"></div>
-                        <div class="text">
-                            <big>90%</big>
-                            <small>Team Work</small>
-                        </div>
-                    </div>
-
-                    <div class="box">
-                        <div class="circle" data-dots="70" data-percent="95"></div>
-                        <div class="text">
-                            <big>95%</big>
-                            <small>Creativity</small>
-                        </div>
-                    </div>
-
-                    <div class="box">
-                        <div class="circle" data-dots="70" data-percent="80"></div>
-                        <div class="text">
-                            <big>80%</big>
-                            <small>Leadership</small>
-                        </div>
-                    </div>
-
-                    <div class="box">
-                        <div class="circle" data-dots="70" data-percent="85"></div>
-                        <div class="text">
-                            <big>85%</big>
-                            <small>Communications</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </section>
-
-    <!------- Portfolio Section ------------------------------------------------->
-
-    <section id="portfolio" class="portfolio">
-        <div class="main-text scroll-scale">
-            <span>What I have done</span>
-            <h2>Latest Projects</h2>
-        </div>
-
-        <div class="container">
-            <div class="filter-buttons scroll-scale">
-                <button class="button" data-filter="all">All</button>
-                <button class="button" data-filter=".web">Web Apps</button>
-                <button class="button" data-filter=".inter">Interacting</button>
-            </div>
-
-            <div class="portfolio-gallery scroll-bottom">
-                <div class="port-box mix web">
-                    <div class="port-image">
-                        <img src="img/Aletheia_project.png">
-                    </div>
-                    <div class="port-content">
-                        <h3>Aletheia</h3>
-                        <p>
-                            A full-stack platform helping CS students navigate their field, interactive visual explanations of core CS concepts, an AI-driven skills quiz and career planner, and community-curated learning roadmaps.
-                        </p>
-                        <a href="https://aletheia-ashen.vercel.app/"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="port-box mix web">
-                    <div class="port-image">
-                        <img src="img/A_star_algorithm.png">
-                    </div>
-                    <div class="port-content">
-                        <h3>A* Pathfinding Visualizer</h3>
-                        <p>
-                           An interactive web application engineered to visualize the A* (A-Star) Pathfinding Algorithm.
-
-                    This project contextualizes standard graph theory through the lens of a strategy game base attack. Users can construct impenetrable walls and defensive layouts, then initiate the algorithm to watch the mathematical logic route the optimal path to the target in real-time.
-                        </p>
-                        <a href="https://imhammad.github.io/pathfinding-visualizer/"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-                <div class="port-box mix inter">
-                    <div class="port-image">
-                        <img src="img/Hamies_Book_Garden.png">
-                    </div>
-                    <div class="port-content">
-                        <h3>Hammies Book Garden</h3>
-                        <p>
-                            A digital sanctuary for readers.
-Here, you can wander through shelves of stories, read gentle summaries,
-share your thoughts through reviews, and discover what others felt before you.
-                        </p>
-                        <a href="https://github.com/imhammad/Hamies_Book_Garden/"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!------- Contact Section ------------------------------------------------->
-
-    <section id="contact" class="contact">
-        <div class="main-text scroll-scale">
-            <span>ask me questions</span>
-            <h2>Contact Me</h2>
-        </div>
-
-        <form action="#" class="scroll-bottom">
-            <input type="text" placeholder="Name">
-            <input type="text" placeholder="Email">
-            <input type="text" placeholder="Address">
-            <input type="number" placeholder="Phone Number">
-            <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
-        </form>
-        <div class="btn-box formBtn">
-            <button type="submit" class="btn">Send Message</button>
-        </div>
-    </section>
-
-    <!------- Footer Of Website ------------------------------------------------->
-
-    <footer>
-        <p>Copyright &copy; 2026 by Hammad Hassan || All Rights Reserved</p>
-        <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
-    </footer>
-
-    <script src="mixitup.min.js"></script>
-    <script src="script.js"></script>
+<footer class="w">
+  <p class="big"><a href="mailto:hammadhassan319@gmail.com">Write to me.</a></p>
+  <div class="end"><span>hammadhassan319@gmail.com</span><a href="Hammad_Hassan_Resume.pdf">Resume</a><a href="https://github.com/imhammad">GitHub</a><a href="https://www.linkedin.com/in/hammad-has/">LinkedIn</a></div>
+</footer>
+<script src="main.js"></script>
 </body>
 </html>
